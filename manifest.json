@@ -53,7 +53,7 @@
   "CodePathWin": "plugin/index.js",
   "Description": "Статус работы агентов OpenChamber (OpenCode) на кнопках StreamDock",
   "Version": "1.0.0",
-  "URL": "https://github.com/anomalyco/opencode",
+  "URL": "https://github.com/gravity-ds/mirabox-openchamber-agents",
   "OS": [
     { "Platform": "windows", "MinimumVersion": "10" }
   ],
