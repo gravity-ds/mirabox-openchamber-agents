@@ -1,0 +1,17 @@
+{
+  "Description": "OpenChamber (OpenCode) agent activity on StreamDock buttons",
+  "Name": "OpenChamber Agents",
+  "Category": "OpenChamber",
+  "com.openchamber.agents.session": {
+    "Name": "Agent (session)",
+    "Tooltip": "One OpenChamber session status; press to switch, rotate to pick a session"
+  },
+  "com.openchamber.agents.all": {
+    "Name": "Agents (all)",
+    "Tooltip": "All session statuses on one button"
+  },
+  "com.openchamber.agents.attention": {
+    "Name": "Needs attention",
+    "Tooltip": "How many sessions wait for you; press to jump to the first"
+  }
+}

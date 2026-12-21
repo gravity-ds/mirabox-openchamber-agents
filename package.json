@@ -1,0 +1,6 @@
+{
+  "name": "com.openchamber.agents.sdplugin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs"
+}

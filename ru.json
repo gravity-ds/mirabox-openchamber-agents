@@ -1,0 +1,17 @@
+{
+  "Description": "Статус работы агентов OpenChamber (OpenCode) на кнопках StreamDock",
+  "Name": "OpenChamber Agents",
+  "Category": "OpenChamber",
+  "com.openchamber.agents.session": {
+    "Name": "Агент (сессия)",
+    "Tooltip": "Статус одной сессии OpenChamber; нажатие — переключить на неё, крутилка — выбрать сессию"
+  },
+  "com.openchamber.agents.all": {
+    "Name": "Агенты (все)",
+    "Tooltip": "Статусы всех сессий на одной кнопке"
+  },
+  "com.openchamber.agents.attention": {
+    "Name": "Требуют внимания",
+    "Tooltip": "Сколько сессий ждут вашего ответа; нажатие — перейти к первой"
+  }
+}

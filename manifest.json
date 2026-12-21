@@ -1,0 +1,62 @@
+{
+  "Actions": [
+    {
+      "UUID": "com.openchamber.agents.session",
+      "Icon": "images/icon-agent",
+      "Name": "Агент (сессия)",
+      "Tooltip": "Статус одной сессии OpenChamber; нажатие — переключить на неё, крутилка — выбрать сессию",
+      "Controllers": ["Keypad", "Knob", "Information"],
+      "UserTitleEnabled": false,
+      "SupportedInMultiActions": false,
+      "Settings": { "design": "neon", "sessionId": "" },
+      "States": [
+        { "FontSize": "12", "FontStyle": "Bold", "TitleAlignment": "bottom", "ShowTitle": false, "Image": "images/icon-agent" }
+      ],
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "UUID": "com.openchamber.agents.all",
+      "Icon": "images/icon-all",
+      "Name": "Агенты (все)",
+      "Tooltip": "Статусы всех сессий на одной кнопке",
+      "Controllers": ["Keypad", "Knob", "Information"],
+      "UserTitleEnabled": false,
+      "SupportedInMultiActions": false,
+      "Settings": { "layout": "rows" },
+      "States": [
+        { "FontSize": "12", "FontStyle": "Bold", "TitleAlignment": "bottom", "ShowTitle": false, "Image": "images/icon-all" }
+      ],
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    },
+    {
+      "UUID": "com.openchamber.agents.attention",
+      "Icon": "images/icon-attention",
+      "Name": "Требуют внимания",
+      "Tooltip": "Сколько сессий ждут вашего ответа; нажатие — перейти к первой",
+      "Controllers": ["Keypad", "Knob", "Information"],
+      "UserTitleEnabled": false,
+      "SupportedInMultiActions": false,
+      "Settings": { "design": "neon" },
+      "States": [
+        { "FontSize": "12", "FontStyle": "Bold", "TitleAlignment": "bottom", "ShowTitle": false, "Image": "images/icon-attention" }
+      ],
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    }
+  ],
+  "SDKVersion": 1,
+  "Author": "Loom",
+  "Name": "OpenChamber Agents",
+  "Icon": "images/plugin",
+  "CategoryIcon": "images/category",
+  "Category": "OpenChamber",
+  "CodePath": "plugin/index.js",
+  "CodePathWin": "plugin/index.js",
+  "Description": "Статус работы агентов OpenChamber (OpenCode) на кнопках StreamDock",
+  "Version": "1.0.0",
+  "URL": "https://github.com/anomalyco/opencode",
+  "OS": [
+    { "Platform": "windows", "MinimumVersion": "10" }
+  ],
+  "Software": { "MinimumVersion": "3.10.188.226" },
+  "Nodejs": { "Version": "20" }
+}

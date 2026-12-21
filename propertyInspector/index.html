@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>OpenChamber Agents</title>
+    <style>
+        body {
+            font-family: "Segoe UI", system-ui, sans-serif;
+            color: #eee;
+            background: #1f1f1f;
+            padding: 12px;
+            margin: 0;
+            font-size: 13px;
+        }
+        h3 { margin: 0 0 4px; font-size: 15px; color: #c4b5fd; }
+        .sub { opacity: .6; font-size: 11px; margin-bottom: 10px; }
+        label { display: block; margin: 10px 0 4px; opacity: .85; font-weight: 500; }
+        select {
+            width: 100%; box-sizing: border-box; padding: 6px 8px;
+            border: 1px solid #3a3a3a; border-radius: 5px;
+            background: #2a2a2a; color: #eee; font-size: 12px;
+        }
+        .designs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; margin-top: 6px; }
+        .design-card {
+            padding: 6px 8px; border-radius: 6px; background: #262626;
+            border: 1px solid #383838; cursor: pointer; user-select: none;
+            font-size: 12px; font-weight: 600; color: #e4e4e7;
+        }
+        .design-card.active { border-color: #a78bfa; background: rgba(167,139,250,.16); color: #d8ccff; }
+        button {
+            margin-top: 10px; width: 100%; border: 1px solid #7c3aed;
+            background: #3b1d6e; color: #ddd6fe; border-radius: 5px;
+            padding: 7px 10px; font-size: 12px; font-weight: 600; cursor: pointer;
+        }
+        .status {
+            margin-top: 10px; font-family: ui-monospace, Consolas, monospace; font-size: 11px;
+            padding: 6px 8px; border-radius: 5px; background: #2a2a2a;
+            border: 1px solid #3a3a3a; white-space: pre-wrap; min-height: 14px;
+        }
+        .hint { opacity: .55; font-size: 11px; margin-top: 12px; line-height: 1.5; }
+    </style>
+</head>
+
+<body>
+    <h3>OpenChamber Agents</h3>
+    <div class="sub">Статус агентов OpenCode в OpenChamber</div>
+
+    <div id="sessionRow">
+        <label>Сессия</label>
+        <select id="sessionId">
+            <option value="">Авто (самая активная)</option>
+        </select>
+    </div>
+
+    <div id="layoutRow" style="display:none">
+        <label>Вид</label>
+        <div id="layoutGrid" class="designs"></div>
+    </div>
+
+    <div id="designRow">
+        <label>Дизайн</label>
+        <div id="designGrid" class="designs"></div>
+    </div>
+
+    <div id="attentionNote" class="hint" style="display:none">
+        Кнопка показывает, сколько сессий ждут вашего ответа. Нажатие — перейти к первой.
+    </div>
+
+    <button id="refresh">Обновить сейчас</button>
+    <div id="status" class="status">—</div>
+
+    <div class="hint">
+        • Нажатие на кнопку — переключить OpenChamber на эту сессию.<br>
+        • Крутилка — выбор сессии (или вида на «все»).<br>
+        • GIF-анимация включается, пока агент работает.
+    </div>
+
+    <script src="./index.js"></script>
+</body>
+
+</html>
